@@ -68,6 +68,7 @@ I enjoy working across the complete development lifecycle — from designing API
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Visualization-013243?style=flat-square&logo=Visualization&logoColor=white" />
 </p>
 
 ---
